@@ -20,6 +20,9 @@ if errorlevel 1 (
   pause
   exit /b 1
 )
+for /f "tokens=2 delims=:" %%A in ('ipconfig ^| findstr /i "IPv4"') do set "IP=%%A"
+set "IP=%IP: =%"
 echo Starting MediaPlay at http://127.0.0.1:8080
+echo Can be accessed by other devices at: http://%IP%:8080
 start http://%IP%:8080
 php -S 0.0.0.0:8080
