@@ -16,6 +16,8 @@ if ! command -v php >/dev/null 2>&1; then
   echo "PHP is required. Install PHP and run this script again."
   exit 1
 fi
-echo "Starting MediaPlay at http://$(hostname '{print $1}'):8080"
 
+IP=$(hostname -I | awk '{print $1}')
+echo "Starting MediaPlay at http://$IP:8080"
+echo "Can be accessed at: http://$IP:8080"
 php -S 0.0.0.0:8080
