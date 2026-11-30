@@ -21,14 +21,15 @@ Other tools: Local Storage and IndexedDB for browser data, FFmpeg for optional m
 
 Linux:
 
-```sh
+```
+sh
 chmod +x start.sh
 ./start.sh
 ```
 
 Windows: run `start.bat`.
 
-MediaPlay listens only at `http://127.0.0.1:8080`.
+Mediaplay server can be accessed by other devices using the server's local IP address and its appropriate port.
 
 ## Authorize media
 
